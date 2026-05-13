@@ -1,0 +1,51 @@
+{
+  "accuracy": 0.94,
+  "classification_report": {
+    "cancellation": {
+      "precision": 0.8064516129032258,
+      "recall": 1.0,
+      "f1-score": 0.8928571428571429,
+      "support": 50.0
+    },
+    "general": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 50.0
+    },
+    "scheduling": {
+      "precision": 1.0,
+      "recall": 0.76,
+      "f1-score": 0.8636363636363636,
+      "support": 50.0
+    },
+    "substitution": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 50.0
+    },
+    "accuracy": 0.94,
+    "macro avg": {
+      "precision": 0.9516129032258065,
+      "recall": 0.94,
+      "f1-score": 0.9391233766233766,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.9516129032258064,
+      "recall": 0.94,
+      "f1-score": 0.9391233766233766,
+      "support": 200.0
+    }
+  },
+  "entity_accuracies": {
+    "module_acc": 0.995,
+    "date_acc": 1.0,
+    "ta_acc": 1.0,
+    "replacement_acc": 0.75,
+    "groups_acc": 0.66,
+    "times_acc": 0.465,
+    "rooms_acc": 0.975
+  }
+}
